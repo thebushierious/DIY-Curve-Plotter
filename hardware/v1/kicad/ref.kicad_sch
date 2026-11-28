@@ -2520,49 +2520,101 @@
 		)
 		(uuid "fd3cf4e4-a029-424f-99f6-1cb726b214a2")
 	)
-	(hierarchical_label "+15V"
+	(global_label "+15V"
 		(shape input)
 		(at 101.6 34.29 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "33165954-97fb-436d-ab10-2f14f3cc78a1")
+		(uuid "29959eac-09cb-4a16-8cbb-e8d83b353c55")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6 26.2248 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
-	(hierarchical_label "-15V"
+	(global_label "-15V"
 		(shape input)
 		(at 101.6 88.9 270)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "513fd508-90c6-4fee-aabb-54505e6b3a94")
+		(uuid "3ff3432b-d783-42da-807d-5d94a7a07401")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6 96.9652 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(hierarchical_label "Vref"
+	(global_label "Vref"
 		(shape output)
 		(at 156.21 60.96 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "7a0dfcea-365d-4bcb-a5e6-3109712563a2")
+		(uuid "4bb2895b-091d-4f07-8c99-0cacdd6d2dd3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 162.8843 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
-	(hierarchical_label "+15V"
+	(global_label "+15V"
 		(shape input)
 		(at 46.99 63.5 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "cf29ff9d-4ad3-4947-b2ea-37e1d0177295")
+		(uuid "f853f49e-8579-491a-a7b0-a2bc0205aa27")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 38.9248 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(symbol
 		(lib_id "custom:FB_Basic")
@@ -2934,7 +2986,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -4597,7 +4649,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)

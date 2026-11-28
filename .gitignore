@@ -9,7 +9,7 @@ _autosave-*
 *.lck
 ~*
 # Generated outputs (attached to releases instead)
-docs/generated/
+docs/images/simulations
 # OS
 .DS_Store
 Thumbs.db

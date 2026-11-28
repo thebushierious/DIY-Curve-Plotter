@@ -1660,28 +1660,53 @@
 		)
 		(uuid "f6830524-78e3-443a-973e-92e8dbd8771f")
 	)
-	(hierarchical_label "+15V"
+	(global_label "+15V"
 		(shape input)
 		(at 46.99 59.69 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "7bb9573a-20a8-4a20-87fd-aa22b73b8e12")
+		(uuid "2fdd1bac-bf01-4398-8205-a534da24f8f7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 38.9248 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
-	(hierarchical_label "5V"
+	(global_label "5V"
 		(shape output)
 		(at 135.89 59.69 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.1588)
 			)
 			(justify left)
 		)
-		(uuid "f25a83c5-e4c8-4547-9960-ff480550ca85")
+		(uuid "c4fd27bc-f254-41c5-a338-e9b25d9394ed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 141.1733 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GNDD")
@@ -1938,7 +1963,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -3071,7 +3096,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)

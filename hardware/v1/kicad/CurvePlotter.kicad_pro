@@ -504,7 +504,7 @@
         "uuid": "d7a5a570-e509-45ae-a7d3-ba88e6083368"
       }
     ],
-    "used_designators": "J11-12,J17-18,HS13",
+    "used_designators": "Q2,D14,D20,#PWR65-66,#PWR76,#PWR85,#PWR90,#PWR93-95,#PWR106-107,#PWR110,#PWR114-117,#PWR125,#PWR131-133,R52-54,R71-72,K4-7,TP53-55",
     "variants": []
   },
   "sheets": [
@@ -531,6 +531,22 @@
     [
       "03491c05-b5f3-4f88-a242-4fe53ef90d21",
       "Logic Board"
+    ],
+    [
+      "0992a896-e737-48e3-a08b-ecbaed32b9ad",
+      "Sweep Generator"
+    ],
+    [
+      "47a13737-1587-41d2-addf-d30ca74104d3",
+      "Step Generator and Range"
+    ],
+    [
+      "bd23bea5-6630-4a59-824d-814abf5c7bd0",
+      "Output Stage and Mode"
+    ],
+    [
+      "579f1483-cc05-49e3-b511-1f8e360021d0",
+      "Measurement"
     ],
     [
       "0c87c16a-bedb-486e-a7c7-cc13502edb7f",
