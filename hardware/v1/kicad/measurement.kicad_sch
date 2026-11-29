@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "9e3149f2-0a1d-4fea-a31d-a3fa37bc11de")
+	(uuid "5e5e4736-a7af-411c-8a6d-f4cb9268d0bb")
 	(paper "A5")
 	(title_block
 		(title "Curve Plotter")

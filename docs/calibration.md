@@ -1,5 +1,7 @@
 # Calibration
 
+> **Not built or tested yet.** This design has not been built or tested. The schematics, component values, part choices, procedures and numbers in this repository are untested and may contain errors. Do not rely on them until a build has been tested and the results are recorded here.
+
 Applies to: v1
 
 Equipment:

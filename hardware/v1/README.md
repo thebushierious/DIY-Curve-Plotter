@@ -1,13 +1,15 @@
 # Curve Plotter v1
 
+> **Not built or tested yet.** This design has not been built or tested. The schematics, component values, part choices, procedures and numbers in this repository are untested and may contain errors. Do not rely on them until a build has been tested and the results are recorded here.
+
 **Status:** in progress
-**KiCad:** 10.0  **Layers:** <!-- TODO: 2? -->  **Size:** <!-- TODO: W x H mm per board -->  **Thickness:** 1.6 mm
+**KiCad:** 10.0  **Layers:** Power 2, DUT 2, Logic 4  **Size:** <!-- TODO: W x H mm per board -->  **Thickness:** 1.6 mm
 
 ## Boards and sheets
 
 | Board or sheet | Function | File |
 |---|---|---|
-| Top level | Interconnect between the three boards (J2/J5, J6/J7, J9/J10, transformer J8) | `CurvePlotter.kicad_sch` |
+| Top level | Interconnect between the three boards (J2/J5, J6/J7, transformer J8) | `CurvePlotter.kicad_sch` |
 | Power Supply Board | ±15 V and 12 V from the transformer (rectifier, UA7815 / LM7915 / UA7812, fuses, rail LEDs) | `power_supply.kicad_sch` |
 | Logic Board | Sweep generator, step counter and DAC, step range, output stage, Y amplifier, front panel wiring | `Logic.kicad_sch` |
 | Logic: 5V Supply | UA7805 from +15 V | `5V_supply.kicad_sch` |
@@ -21,7 +23,7 @@
 
 v1 is based on the Charakterograf (curve plotter) by R. K., "Praktyczny Elektronik" 2/1995, pp. 4–10 (PCB no. 188).
 
-The author, R. K., could not be identified. On 22 November 2026 an email was sent to the publisher asking for permission to publish this derived design; no reply has been received so far.
+The author, R. K., could not be identified. On 22 November 2026 the project author sent an email to the publisher asking for permission to publish this derived design; no reply has been received so far.
 
 Differences from the magazine design:
 
@@ -43,19 +45,20 @@ Differences from the magazine design:
 
 | # | Problem | Workaround | Fixed in |
 |---|---|---|---|
-| 1 | DPST (SW7), SP3T (SW5), SP4T (SW10, SW15) and DP3T (SW4, SW11) switches are hard to source | Use DPDT with one throw unused, or rotary switches with an adjustable stop; see [front panel and switches](../../docs/front-panel.md) | |
-| 2 | The PCB layout does not exist yet | PCBs still to be designed | |
-| 3 | The schematic still labels F1–F3 "5A hold", which would never trip (regulators limit at about 1–2 A) | Built with 500 mA hold polyfuses; change the value on the schematic | v1 build |
+| 1 | The PCB layout does not exist yet | PCBs still to be designed | |
+| 2 | PNP and P-channel curves appear mirrored compared with NPN | Invert the two scope channels | v2 |
+| 3 | Parts are inserted while the unit is running | Use the DUT enable button (planned for v1, see the [roadmap](../../docs/roadmap.md)); until it is fitted, switch the unit off | v1 |
 
 ## Notes
 
-- The screw terminals J13 and J20 (TBL009V-254-03GY-2GY) could alternatively be a 0397000203, as noted on the DUT sheet.
-- Transformer: 2 × 18 V, 15 or 30 VA, toroidal (the build uses the 30 VA), connected to J8. IEC C14 inlet with built-in fuse holder and mains switch. See [SAFETY.md](../../SAFETY.md) for the fuse values.
+- J8 is the transformer input.
+- Transformer: 2 × 18 V, toroidal (the build uses a 50 VA one; 30 VA is also fine), connected to J8. IEC C14 inlet with built-in fuse holder and mains switch. See [SAFETY.md](../../SAFETY.md) for the fuse values and [hardware](../../docs/hardware.md) for the rating.
+- Layers: the Power and DUT boards are 2-layer, the Logic board is 4-layer (see [manufacturing](manufacturing/README.md)).
 
 ## Files
 
 - `kicad/`: project files
-- `bom/extras.csv`: off-board parts (screws, enclosure, transformer, fuses)
+- `bom/extras.csv`: off-board parts with a part number (mating housings and crimp terminals)
 - `manufacturing/`: fab settings and panel config
 - Gerbers, BOMs, PDFs: attached to the [release](https://github.com/thebushierious/DIY-Curve-Plotter/releases)
 

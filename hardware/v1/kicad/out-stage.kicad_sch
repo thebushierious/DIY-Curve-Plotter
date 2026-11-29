@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "7877c2de-0528-4663-817d-2aa071dff24a")
+	(uuid "973006d0-4957-4300-9743-8c87b3e6d6c5")
 	(paper "A3")
 	(title_block
 		(title "Curve Plotter")
@@ -13433,7 +13433,7 @@
 				)
 			)
 		)
-		(property "Value" "SP3T Rot"
+		(property "Value" "SP4T Rot"
 			(at 274.32 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -14231,7 +14231,7 @@
 				)
 			)
 		)
-		(property "Value" "SP3T Rot"
+		(property "Value" "SP4T Rot"
 			(at 274.32 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -16010,7 +16010,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "MRB14B-A"
+		(property "Mfr. No" "A10305RNZQ"
 			(at 87.63 134.62 0)
 			(hide yes)
 			(show_name no)

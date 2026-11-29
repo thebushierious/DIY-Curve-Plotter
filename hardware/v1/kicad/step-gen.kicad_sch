@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "fe001fac-5dae-4586-a7d2-0b284d22f945")
+	(uuid "b4da7666-c5a6-4465-a354-971a21ebaac4")
 	(paper "A3")
 	(title_block
 		(title "Curve Plotter")
@@ -8571,7 +8571,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "MRB24B-A"
+		(property "Mfr. No" "A20305RNZQ"
 			(at 123.19 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -13536,7 +13536,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "MRB24B-A"
+		(property "Mfr. No" "A20305RNZQ"
 			(at 279.4 153.67 0)
 			(hide yes)
 			(show_name no)
