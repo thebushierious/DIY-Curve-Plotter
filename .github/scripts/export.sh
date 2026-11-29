@@ -8,6 +8,8 @@
 # Settings (environment variables):
 #   MFR_FIELD       symbol field holding the manufacturer part number (default "Mfr. No")
 #   STRICT          1 = fail when a part has no part number, 0 = only warn (default 1)
+#   SKIP_FOOTPRINT  regex: parts whose footprint matches are left out of the buying BOM
+#                   (default: plated-hole test points and mounting holes)
 #   USER_GROUP_BY   how the user BOM merges rows (default "Value,Description")
 #
 # Skipped folders: archive/, .history/, *-backups/
@@ -18,6 +20,7 @@ OUT=${2:?output directory}
 MFR_FIELD=${MFR_FIELD:-Mfr. No}
 STRICT=${STRICT:-1}
 USER_GROUP_BY=${USER_GROUP_BY:-Value,Description}
+SKIP_FOOTPRINT=${SKIP_FOOTPRINT:-TestPoint_Plated_Hole|MountingHole}
 
 HERE=$(cd "$(dirname "$0")" && pwd)
 TOOLS="$HERE/bom_tools.py"
@@ -54,12 +57,14 @@ while IFS= read -r PRO <&3; do
   if [ "$MODE" = release ]; then
     TMP=$(mktemp -d)
 
-    # Table of every reference and its part number, to find parts that lack one
-    kicad-cli sch export bom -o "$TMP/debug.csv" \
-      --fields "Reference,$MFR_FIELD" \
-      --labels "Reference,$MFR_FIELD" \
-      --group-by 'Reference' \
-      "$SCH" || STATUS=1
+    # Table of every reference and its part number, to find parts that lack one.
+    # Built from the XML netlist (one entry per reference). The CSV BOM export is not
+    # used for this, because it merges all parts with the same reference prefix.
+    kicad-cli sch export netlist --format kicadxml -o "$TMP/net.xml" "$SCH" || STATUS=1
+    if [ -f "$TMP/net.xml" ]; then
+      python3 "$TOOLS" refs "$TMP/net.xml" "$TMP/debug.csv" "$MFR_FIELD" "$SKIP_FOOTPRINT" \
+        || { echo "::error::$SLUG: could not read the netlist"; STATUS=1; }
+    fi
     if [ -f "$TMP/debug.csv" ]; then
       echo "::group::Reference / $MFR_FIELD table for $SLUG"
       cat "$TMP/debug.csv"
