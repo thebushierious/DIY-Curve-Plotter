@@ -10,7 +10,7 @@
 #   STRICT          1 = fail when a part has no part number, 0 = only warn (default 1)
 #   SKIP_FOOTPRINT  regex: parts whose footprint matches are left out of the buying BOM
 #                   (default: plated-hole test points and mounting holes)
-#   USER_GROUP_BY   how the user BOM merges rows (default "Value,Description")
+#   USER_GROUP_BY   how the user BOM merges rows (default "Value,Description,Footprint")
 #
 # Skipped folders: archive/, .history/, *-backups/
 set -u
@@ -19,7 +19,7 @@ MODE=${1:?mode: release or docs}
 OUT=${2:?output directory}
 MFR_FIELD=${MFR_FIELD:-Mfr. No}
 STRICT=${STRICT:-1}
-USER_GROUP_BY=${USER_GROUP_BY:-Value,Description}
+USER_GROUP_BY=${USER_GROUP_BY:-Value,Description,Footprint}
 SKIP_FOOTPRINT=${SKIP_FOOTPRINT:-TestPoint_Plated_Hole|MountingHole}
 
 HERE=$(cd "$(dirname "$0")" && pwd)
@@ -94,8 +94,8 @@ while IFS= read -r PRO <&3; do
 
     # User BOM: reference, value, description
     kicad-cli sch export bom -o "$DEST/${PFX}bom-user.csv" \
-      --fields 'Reference,Value,Description' \
-      --labels 'Reference,Value,Description' \
+      --fields 'Reference,Value,Footprint,Description' \
+      --labels 'Reference,Value,Footprint,Description' \
       --group-by "$USER_GROUP_BY" \
       --sort-field 'Reference' \
       --ref-delimiter ', ' \
