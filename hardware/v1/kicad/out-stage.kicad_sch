@@ -11396,7 +11396,7 @@
 				)
 			)
 		)
-		(property "Description" "Silver"
+		(property "Description" ""
 			(at 203.2 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14905,7 +14905,7 @@
 				)
 			)
 		)
-		(property "Description" "Silver"
+		(property "Description" ""
 			(at 176.53 96.012 0)
 			(hide yes)
 			(show_name no)

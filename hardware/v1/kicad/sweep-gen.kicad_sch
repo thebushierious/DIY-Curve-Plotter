@@ -6115,7 +6115,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SamacSys_Parts:JW2SN-DC12V"
 			(at 146.05 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -6148,7 +6148,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" ""
+		(property "Mfr. No" "JW2SN-DC12V"
 			(at 146.05 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7474,7 +7474,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SamacSys_Parts:JW2SN-DC12V"
 			(at 151.13 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7507,7 +7507,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" ""
+		(property "Mfr. No" "JW2SN-DC12V"
 			(at 151.13 101.6 0)
 			(hide yes)
 			(show_name no)
