@@ -8133,7 +8133,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "AP2D200SZBE"
+		(property "Mfr. No" "KFB2DNA1BBB"
 			(at 64.77 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -9245,19 +9245,19 @@
 			)
 		)
 		(pin "5"
-			(uuid "8125a229-6b04-4758-9e0b-c70a28147fd1")
+			(uuid "8125a229-6b04-4758-9e0b-c70a28147fd2")
 		)
 		(pin "1"
-			(uuid "8244548c-a41d-43b4-80ad-95fe46656b52")
+			(uuid "8244548c-a41d-43b4-80ad-95fe46656b53")
 		)
 		(pin "4"
-			(uuid "39de7a50-8096-4622-9cb6-ea587bf5a82a")
+			(uuid "39de7a50-8096-4622-9cb6-ea587bf5a82b")
 		)
 		(pin "2"
-			(uuid "712bb3be-2e5f-49ec-8a4d-4e2199db2d68")
+			(uuid "712bb3be-2e5f-49ec-8a4d-4e2199db2d69")
 		)
 		(pin "3"
-			(uuid "63e85958-db38-4821-b452-b6edfe0e489f")
+			(uuid "63e85958-db38-4821-b452-b6edfe0e48a0")
 		)
 		(instances
 			(project "CurvePlotter"
