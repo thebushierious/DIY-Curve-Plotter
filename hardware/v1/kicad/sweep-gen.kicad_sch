@@ -5777,7 +5777,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5006"
+		(property "Mfr. No" "534-5006"
 			(at 251.46 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -8432,7 +8432,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5006"
+		(property "Mfr. No" "534-5006"
 			(at 49.53 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9342,7 +9342,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5005"
+		(property "Mfr. No" "534-5005"
 			(at 55.88 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -9524,7 +9524,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5005"
+		(property "Mfr. No" "534-5005"
 			(at 236.22 111.76 0)
 			(hide yes)
 			(show_name no)

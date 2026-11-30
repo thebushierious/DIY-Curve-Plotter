@@ -26,5 +26,5 @@ The order is chosen so each board is tested on its own before it is connected to
 ## Checks
 
 - Polarity of electrolytic capacitors, diodes, LEDs and the regulators (the LM7915 has a different pinout from the 78xx).
-- The make-before-break switches (SW3 and SW11) are the right type.
+- SW3 and SW11 are the non-shorting type (C&K A20405RNZQ and A20305RNZQ).
 - Nothing on the front panel is connected to the mains, and every metal panel has continuity to the earth pin.

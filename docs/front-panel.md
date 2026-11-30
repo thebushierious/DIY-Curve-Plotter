@@ -7,9 +7,9 @@ This page lists every control on the front panel, what it does, and the text to 
 ## Switch contact requirements
 
 - All switches are **break-before-make, except two**:
-  - **SW3A/B** (DP4T rotary, base current per step): make-before-break, **gold** contacts (low-level signal).
-  - **SW11A/B** (DP3T rotary, emitter shunt range): make-before-break, **silver** contacts (carries the DUT current).
-- Contact material of the other switches is set in the schematic (silver for SW6 and SW10, which carry the DUT current; gold for SW4, SW8, SW9 and SW15, which switch low-level signals). Use the same material when a switch is replaced.
+  - **SW3A/B** (DP4T rotary, base current per step): non-shorting, **silver** contacts (the range resistors are 1 kΩ or more, so contact resistance does not matter); change the range with DUT ENABLE off.
+  - **SW11A/B** (DP3T rotary, emitter shunt range): non-shorting, **silver** contacts (350 mA DC rating, enough for the 100 mA full scale); change the range with DUT ENABLE off.
+- Contact material of the other switches is set in the schematic (silver for SW3, SW4, SW6, SW10 and SW11; gold for SW8, SW9 and SW15, which switch low-level signals). Use the same material when a switch is replaced.
 
 ## Controls
 
@@ -18,14 +18,14 @@ This page lists every control on the front panel, what it does, and the text to 
 | SW1 | SPST | N / P | NPN or PNP (N- or P-channel): switches the polarity relays K1–K3 (see theory) |
 | SW12 | push button | STEP | Advances the step counter in Step mode |
 | SW4A/B | DP3T rotary | Auto / Step / Pot | Step source: automatic (one step per sweep), manual button, or the 10-turn pot |
-| SW3A/B | DP4T rotary | 1 µA/Step, 10 µA/Step, 100 µA/Step, 1 mA/Step | Base current per step (R19 1 MΩ, R16 100 kΩ, R17 10 kΩ, R18 1 kΩ); make-before-break, gold |
+| SW3A/B | DP4T rotary | 1 µA/Step, 10 µA/Step, 100 µA/Step, 1 mA/Step | Base current per step (R19 1 MΩ, R16 100 kΩ, R17 10 kΩ, R18 1 kΩ); non-shorting, silver |
 | SW5 | SP3T rotary | ×1, ×1/2, ×1/10 | Scale of the gate-voltage step for FETs |
 | SW9A/B | DPDT | BJT / FET | Device type |
 | SW8 | SPDT | JFET / MOS | Type of FET |
 | SW6A/B/C | 3PDT | Output / Transfer | Output: I<sub>C</sub> = f(V<sub>CE</sub>), X shows V<sub>CE</sub>. Transfer: I<sub>C</sub> = f(I<sub>B</sub>), X shows I<sub>B</sub>. Y shows I<sub>C</sub> in both. Replaces the two sets of output terminals of the magazine design |
 | SW15 | SP4T rotary | 10 µA/V, 20 µA/V, 50 µA/V, 1 mA/V | Transfer mode only: base current per volt of the ramp, through R73 100 kΩ, R71 ∥ R72 (50 kΩ), R44 20 kΩ, R43 1 kΩ |
 | SW10 | SP4T rotary | R59 47 Ω 2 W, R60 470 Ω ½ W, R61 4.7 kΩ, bypass | Collector series resistor. In the bypass position the collector is connected directly, without a series resistor |
-| SW11A/B | DP3T rotary | R55 100 Ω, R56 10 Ω, R57 1 Ω (all 0.1 %, R57 ½ W) | Emitter shunt (current range). Pole A carries the emitter current, pole B senses the shunt through R25 to the Y amplifier; make-before-break, silver |
+| SW11A/B | DP3T rotary | R55 100 Ω, R56 10 Ω, R57 1 Ω (all 0.1 %, R57 ½ W) | Emitter shunt (current range). Pole A carries the emitter current, pole B senses the shunt through R25 to the Y amplifier; non-shorting, silver |
 | SW14 | SPDT | 10 V / 5 V | Fixed collector-emitter voltage for the transfer characteristics (negative for PNP) |
 | SW7A/B | DPDT (used as DPST) | | Closed: shorts R37 and R38 so the booster transistors are off and the collector current is limited to about 25 mA (protects small transistors). Open: full 100 mA |
 
@@ -64,7 +64,7 @@ The text to engrave or stick on the case. Text in **bold** is the label itself; 
 | SW3A/B | **BASE STEP (BJT only)** | **1 µA** / **10 µA** / **100 µA** / **1 mA** | Base current per step |
 | SW5 | **GATE STEP (FET only)** | **×1** / **×½** / **×1/10** | Scale of the gate-voltage step (1 V per step at ×1) |
 | SW4A/B | **STEP MODE** | **AUTO** / **STEP** / **POT** | One step per sweep / manual button / 10-turn pot |
-| SW12 | **STEP** | push button | Next step in STEP mode |
+| SW12 | **STEP** | large push button (C&K AP2D200SZBE, momentary) | Next step in STEP mode |
 | P10 | **STEP POT** | 10-turn knob | Used in POT mode (0 to 7 V) |
 
 ### Measurement
@@ -82,7 +82,7 @@ The text to engrave or stick on the case. Text in **bold** is the label itself; 
 
 | Control | Label | Positions | Notes |
 |---|---|---|---|
-| Push button | **DUT ENABLE** | push to toggle | Connects the DUT pins to the circuit or disconnects them (relays K4 and K5, see the [roadmap](roadmap.md)). It always starts in the OFF state at power-up. Switch it OFF before a part is inserted, changed or removed |
+| Push button, red (ZF KFB2DNA1BBB) | **DUT ENABLE** | push to toggle | Connects the DUT pins to the circuit or disconnects them (relays K4 and K5, see the [roadmap](roadmap.md)). It always starts in the OFF state at power-up. Switch it OFF before a part is inserted, changed or removed |
 | LED | **DUT ON** | | On when the DUT pins are connected |
 
 ### Connectors and indicators
@@ -108,9 +108,9 @@ The trimmers (P1 to P9, P11, P12) are inside the case and are not labelled on th
 |---|---|---|---|
 | A10405RNCQ (C&K) | SP4T, 30° index, non-shorting, silver contacts (SW10) | 6.35 mm, flatted, 12.7 mm long (code `05` = 0.5"), 3/8-32 bushing | The 1.5" version (A10415RNCQ) is too long for a normal knob; use the 0.5" part. |
 | A12405RNZB (C&K) | SP4T, 90° index, non-shorting, gold contacts | 6.35 mm, flatted, 12.7 mm long | 0.4 VA, 20 V rating: low-level signals only. |
-| 44A30-01-2-03S (Grayhill) | DP3T, 30° index, **shorting** | 6.35 mm (series 42/44 drawing), 11.1 mm actuator length, 3/8-32 bushing | Make-before-break: check that shorting adjacent positions is harmless. |
-| 09A45-01-2-04S (Grayhill) | DP4T, 45° index, **shorting**, 250 mA | Shaft size not confirmed, 9.53 mm actuator length | Short: little shaft remains in front of the panel. Check the shaft diameter in the Grayhill series 09 datasheet before buying knobs. |
-| A20305RNZQ / A10305RNZQ (C&K) | DP3T (SW4) / SP3T (SW5), non-shorting, gold contacts, 2.5 A AC / 350 mA DC | 6.35 mm, flatted, 12.7 mm long (code `05`) | Replace the NKK MRB24B-A (SW4, 3.17 mm shaft) and MRB14B-A (SW5), so that one knob fits every control. Same family as SW10 and SW15. Check availability on Mouser. Alternative: Grayhill 44A30-01-2-03N (DP3T) and 44A30-01-1-03N (SP3T), non-shorting versions of the SW11 family. |
+| A20305RNZQ (C&K), used for SW4 and SW11 | DP3T, non-shorting, silver contacts, 2.5 A AC / 350 mA DC | 6.35 mm, flatted, 12.7 mm long (code `05`) | Replaces the Grayhill 44A30-01-2-03S (about 217 PLN, shorting, backordered). |
+| A20405RNZQ (C&K) | DP4T (SW3), non-shorting, silver contacts, 2.5 A AC / 350 mA DC | 6.35 mm, flatted, 12.7 mm long (code `05`) | Replaces the Grayhill 09A45-01-2-04S (about 442 PLN, shorting, backordered). |
+| A10305RNZQ (C&K) | SP3T (SW5); the DP3T A20305RNZQ (SW4 and SW11) is in the row above, non-shorting, silver contacts, 2.5 A AC / 350 mA DC | 6.35 mm, flatted, 12.7 mm long (code `05`) | Replace the NKK MRB24B-A (SW4, 3.17 mm shaft) and MRB14B-A (SW5), so that one knob fits every control. Same family as SW10 and SW15. Check availability on Mouser. Alternative: Grayhill 44A30-01-2-03N (DP3T) and 44A30-01-1-03N (SP3T), non-shorting versions of the SW11 family. |
 | 3549S-1AA-103A (Bourns) | 10 kΩ, 10-turn, 2 W | 6.35 mm, 20.6 mm long, 9.525 mm mounting hole | Use a turns-counting dial or a plain knob on a 6.35 mm shaft. |
 
 Shaft length that is usable = actuator length − panel thickness (1.6 mm for the 1456 top panel) − nut and washer (about 3 mm). A knob needs about 8 mm to 12 mm of shaft.

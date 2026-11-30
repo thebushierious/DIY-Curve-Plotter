@@ -7176,7 +7176,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "AP2D200SZBE"
+		(property "Mfr. No" "KFB2DNA1BBB"
 			(at 63.5 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -7529,7 +7529,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5006"
+		(property "Mfr. No" "534-5006"
 			(at 130.81 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -8098,7 +8098,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5005"
+		(property "Mfr. No" "534-5005"
 			(at 190.5 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -8127,7 +8127,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -8276,7 +8276,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5005"
+		(property "Mfr. No" "534-5005"
 			(at 335.28 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -8856,7 +8856,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10674,7 +10674,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5005"
+		(property "Mfr. No" "534-5005"
 			(at 190.5 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -10782,7 +10782,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10872,7 +10872,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -12023,7 +12023,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -12174,7 +12174,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5006"
+		(property "Mfr. No" "534-5006"
 			(at 172.72 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -12370,7 +12370,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5006"
+		(property "Mfr. No" "534-5006"
 			(at 275.59 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12782,7 +12782,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "SamacSys_Parts:JW2SN-DC12V"
 			(at 295.91 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12815,7 +12815,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" ""
+		(property "Mfr. No" "JW2SN-DC12V"
 			(at 295.91 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -12944,7 +12944,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13748,7 +13748,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5006"
+		(property "Mfr. No" "534-5006"
 			(at 337.82 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -14189,7 +14189,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5005"
+		(property "Mfr. No" "534-5005"
 			(at 190.5 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -14466,7 +14466,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5005"
+		(property "Mfr. No" "534-5005"
 			(at 137.16 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -14554,7 +14554,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5005"
+		(property "Mfr. No" "534-5005"
 			(at 260.35 135.89 0)
 			(hide yes)
 			(show_name no)

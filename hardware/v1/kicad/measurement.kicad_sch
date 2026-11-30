@@ -2288,7 +2288,7 @@
 				)
 			)
 		)
-		(property "Description" "Make-before-break, Silver"
+		(property "Description" ""
 			(at 91.44 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -2310,7 +2310,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "44A30-01-2-03S"
+		(property "Mfr. No" "A20305RNZQ"
 			(at 91.44 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -2421,7 +2421,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5006"
+		(property "Mfr. No" "534-5006"
 			(at 154.94 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2712,7 +2712,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "5005"
+		(property "Mfr. No" "534-5005"
 			(at 154.94 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -3602,7 +3602,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd200f2e-f8fa-4c34-93c5-be36c8d85282")
 		(property "Reference" "SW11"
-			(at 51.435 44.45 0)
+			(at 51.435 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3644,7 +3644,7 @@
 				)
 			)
 		)
-		(property "Description" "Make-before-break, Silver"
+		(property "Description" ""
 			(at 51.435 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3665,7 +3665,7 @@
 				)
 			)
 		)
-		(property "Mfr. No" "44A30-01-2-03S"
+		(property "Mfr. No" "A20305RNZQ"
 			(at 48.26 53.34 0)
 			(hide yes)
 			(show_name no)

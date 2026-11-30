@@ -2,7 +2,7 @@
 
 Applies to: v1
 
-There are 55 test points (TP1 to TP55), taken from the schematic. Each one is either a **loop** (part numbers 5005 red and 5006 black, for a scope probe hook or a ground clip) or a **plated-hole test point** (a plain 3.0 mm pad, for a multimeter probe). 25 are loops and 30 are plated-hole points.
+There are 55 test points (TP1 to TP55), taken from the schematic. Each one is either a **loop** (Keystone Electronics part numbers 5005 red and 5006 black, for a scope probe hook or a ground clip) or a **plated-hole test point** (a plain 3.0 mm pad, for a multimeter probe). 25 are loops and 30 are plated-hole points.
 
 Where a signal has two test points, one is a loop (for the scope) and the other is a plated-hole point (for a multimeter), so both can be connected at the same time. The two points are the same net. These are the pairs:
 
