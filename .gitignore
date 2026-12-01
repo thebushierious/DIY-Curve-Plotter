@@ -7,9 +7,9 @@ fp-info-cache
 _autosave-*
 *.bak
 *.lck
+simulations/
 ~*
 # Generated outputs (attached to releases instead)
-docs/images/simulations
 # OS
 .DS_Store
 Thumbs.db
