@@ -31,7 +31,7 @@ Eight levels from the R-2R ladder, buffered by U2B, with the three ADG419 switch
 
 The Monte Carlo runs vary every resistor independently, so they are pessimistic: resistors in one network match better than their absolute tolerance.
 
-![Ideal staircase](images/simulations/stair-dac-tran.png)
+![Ideal staircase](./images/simulations/stair-dac-tran.png)
 ![2 % resistors](images/simulations/stair-dac-mc-2pct.png)
 ![0.1 % resistors](images/simulations/stair-dac-mc-01pct.png)
 ![20 µs steps](images/simulations/stair-dac-speed.png)
