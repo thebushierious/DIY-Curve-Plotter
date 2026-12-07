@@ -9418,16 +9418,16 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3ebabfa5-dc31-4902-bfae-4f99066628b3")
 		(property "Reference" "U9"
-			(at 242.57 107.95 0)
+			(at 238.252 113.792 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "ADG419BN"
@@ -11173,16 +11173,16 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "70f03ad5-ccd2-419c-beb7-96931f6eec54")
 		(property "Reference" "U19"
-			(at 212.09 87.63 0)
+			(at 207.264 93.218 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "ADG419BN"
@@ -14590,13 +14590,14 @@
 		(dnp no)
 		(uuid "fa11f742-ff59-4dd7-8a52-41737b4912fa")
 		(property "Reference" "U18"
-			(at 227.33 97.79 0)
+			(at 222.504 103.378 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "ADG419BN"
