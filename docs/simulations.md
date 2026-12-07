@@ -31,10 +31,10 @@ Eight levels from the R-2R ladder, buffered by U2B, with the three ADG419 switch
 
 The Monte Carlo runs vary every resistor independently, so they are pessimistic: resistors in one network match better than their absolute tolerance.
 
-![Ideal staircase](./images/simulations/stair-dac-tran.png)
-![2 % resistors](images/simulations/stair-dac-mc-2pct.png)
-![0.1 % resistors](images/simulations/stair-dac-mc-01pct.png)
-![20 µs steps](images/simulations/stair-dac-speed.png)
+![Ideal staircase](images/simulation/stair-dac-tran.png)
+![2 % resistors](images/simulation/stair-dac-mc-2pct.png)
+![0.1 % resistors](images/simulation/stair-dac-mc-01pct.png)
+![20 µs steps](images/simulation/stair-dac-speed.png)
 
 ## 2. Collector voltage source (U5B, Q8, Q3)
 
@@ -63,13 +63,13 @@ SW7 closed (booster bypass) into 100 Ω: the output reaches only 2.57 V, about 2
 
 K2 and SW14 give +10 V, +5 V, −10 V and −5 V. Contact resistance up to 500 mΩ has no visible effect.
 
-![Step with load, hFE 100](images/simulations/collector-tran-load.png)
-![Step with load, hFE 250](images/simulations/collector-tran-load-hfe250.png)
-![SW7 bypass](images/simulations/collector-tran-bypass.png)
-![Loop gain, hFE 100](images/simulations/collector-loop-gain.png)
-![Loop gain, hFE 250](images/simulations/collector-loop-gain-hfe250.png)
-![K2 and SW14, sweep of the polarity](images/simulations/collector-polarity-range.png)
-![K2 and SW14, four output levels](images/simulations/collector-levels.png)
+![Step with load, hFE 100](images/simulation/collector-tran-load.png)
+![Step with load, hFE 250](images/simulation/collector-tran-load-hfe250.png)
+![SW7 bypass](images/simulation/collector-tran-bypass.png)
+![Loop gain, hFE 100](images/simulation/collector-loop-gain.png)
+![Loop gain, hFE 250](images/simulation/collector-loop-gain-hfe250.png)
+![K2 and SW14, sweep of the polarity](images/simulation/collector-polarity-range.png)
+![K2 and SW14, four output levels](images/simulation/collector-levels.png)
 
 ## 3. Base current pump (U10B, SW3)
 
@@ -86,16 +86,16 @@ All ranges are within 0.3 % at 7 V. At 1 V the 100 k range reads 10.16 µA (1.6 
 
 Open: on the 1 µA range with Rc of 20 mΩ or 500 mΩ, the reading at 190 µs was 0.49 µA instead of 1 µA, while the 7 V reading is correct. This has not been explained.
 
-![Staircase current, 1 mA/V](images/simulations/base-pump-tran.png)
-![All four ranges](images/simulations/base-pump-ranges.png)
+![Staircase current, 1 mA/V](images/simulation/base-pump-tran.png)
+![All four ranges](images/simulation/base-pump-ranges.png)
 
 ## 4. Gate driver (SW5, U4A, U4B, SW8)
 
 The delay from the input to half of the output step is 0.24 µs (100 pF), 0.88 µs (1 nF) and 1.56 µs (2 nF). With SW5 the final output for a 7 V input is 7.0 V, 3.5 V and 0.7 V (×1, ×½, ×1/10). SW8 inverts the output. The delay measurement fails on the ×½, ×1/10 and inverted runs only because the measurement threshold (0.5 V) is not reached; the plots show the correct outputs.
 
-![Gate driver](images/simulations/gate-driver-tran.png)
-![Scale switch SW5](images/simulations/gate-driver-scale.png)
-![Polarity switch SW8](images/simulations/gate-driver-polarity.png)
+![Gate driver](images/simulation/gate-driver-tran.png)
+![Scale switch SW5](images/simulation/gate-driver-scale.png)
+![Polarity switch SW8](images/simulation/gate-driver-polarity.png)
 
 ## 5. Y amplifier (U16A, SW11)
 
@@ -111,16 +111,16 @@ Overdrive with a 5 V pulse: the input clamps at about 0.65 V, the output reaches
 
 With SW11, a 1 mA, 10 mA and 100 mA emitter current through the 100 Ω, 10 Ω and 1 Ω shunts all give 10.2 V at the output. Contact resistance in the current path does not change the output.
 
-![Y amplifier gain](images/simulations/y-amp-ac.png)
-![Overdrive](images/simulations/y-amp-overdrive.png)
-![Shunt ranges](images/simulations/y-amp-shunts.png)
+![Y amplifier gain](images/simulation/y-amp-ac.png)
+![Overdrive](images/simulation/y-amp-overdrive.png)
+![Shunt ranges](images/simulation/y-amp-shunts.png)
 
 ## 6. Sweep output stage (U5A, Q9, Q5)
 
 A ±12 V, 500 Hz triangle into 10 kΩ, 100 Ω and 1 MΩ. The even harmonics are below 7 ppm of the fundamental, so there is no crossover distortion. The total harmonic distortion of 12.09 % is the triangle's own odd harmonics (third harmonic 11.1 %), not distortion of the stage. With SW7 closed into 100 Ω the output limits at about ±2.6 V, the 25 mA mode. The NE555 oscillator is not simulated.
 
-![Sweep output](images/simulations/sweep-output-tran.png)
-![SW7 closed into 100 Ω](images/simulations/sweep-output-sw7.png)
+![Sweep output](images/simulation/sweep-output-tran.png)
+![SW7 closed into 100 Ω](images/simulation/sweep-output-sw7.png)
 
 ## 7. Power supply
 
@@ -134,7 +134,7 @@ Parameters: 20.2 V RMS per winding (18 V rated plus the 12 % typical regulation)
 
 The regulators need about 17 V, so the supply has more than 5 V of margin at 90 % mains. The maximum of 29.6 V is below the 35 V regulator limit and the 50 V capacitor rating. Ripple is about 1.0 V on the positive and 0.4 V on the negative rail. With these loads the 7812 dissipates about 2.5 W at 110 % mains, so the regulators need heatsinks.
 
-![Raw rails](images/simulations/psu-ripple.png)
+![Raw rails](images/simulationspsu-ripple.png)
 
 ## 8. DUT-enable latch and power-on reset
 
@@ -143,8 +143,8 @@ The two relay coils are driven by Q2 (BS170). The coil resistance (270 Ω) is an
 - **Driver:** the drain falls to about 0.3 V when Q2 conducts and the coil current reaches about 42 mA. On turn-off the flyback voltage is clamped at about 12.7 V by D20 and D21, far below the 60 V limit of the BS170.
 - **Power-on reset:** the reset node peaks at about 4.75 V and stays above 3.5 V for 3.35 ms, much longer than a CD4520 reset needs. A supply ramp of 20 ms or more would reduce the peak below the logic-high level.
 
-![Latch driver](images/simulations/latch-tran.png)
-![Power-on reset](images/simulations/por-tran.png)
+![Latch driver](images/simulation/latch-tran.png)
+![Power-on reset](images/simulation/por-tran.png)
 
 ## Not simulated
 
