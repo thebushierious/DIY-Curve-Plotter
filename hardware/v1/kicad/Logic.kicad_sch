@@ -1729,7 +1729,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D3.0mm"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm"
 			(at 38.1 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -1987,7 +1987,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D3.0mm"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm"
 			(at 38.1 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2074,7 +2074,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:BNC_PanelMountable_Vertical"
+		(property "Footprint" "Connector_Wire:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm"
 			(at 229.87 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -2257,7 +2257,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D3.0mm"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm"
 			(at 38.1 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -2420,7 +2420,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:BNC_PanelMountable_Vertical"
+		(property "Footprint" "Connector_Wire:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm"
 			(at 168.91 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -2693,7 +2693,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_Coaxial:BNC_PanelMountable_Vertical"
+		(property "Footprint" "Connector_Wire:SolderWire-1.5sqmm_1x02_P6mm_D1.7mm_OD3mm"
 			(at 86.36 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -3344,7 +3344,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Plated_Hole_D3.0mm"
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm"
 			(at 38.1 102.87 0)
 			(hide yes)
 			(show_name no)

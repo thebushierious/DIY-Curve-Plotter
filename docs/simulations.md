@@ -134,7 +134,7 @@ Parameters: 20.2 V RMS per winding (18 V rated plus the 12 % typical regulation)
 
 The regulators need about 17 V, so the supply has more than 5 V of margin at 90 % mains. The maximum of 29.6 V is below the 35 V regulator limit and the 50 V capacitor rating. Ripple is about 1.0 V on the positive and 0.4 V on the negative rail. With these loads the 7812 dissipates about 2.5 W at 110 % mains, so the regulators need heatsinks.
 
-![Raw rails](images/simulationspsu-ripple.png)
+![Raw rails](images/simulations/psu-ripple.png)
 
 ## 8. DUT-enable latch and power-on reset
 

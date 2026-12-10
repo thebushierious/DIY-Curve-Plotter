@@ -12,8 +12,6 @@ All three boards use **M2** mounting holes: 4 on the DUT board, 4 on the Power S
 
 The standoffs are not made for screws. Each piece has its own interlocking mechanism: a pole fits into a hole. The model is by [theduckom](https://www.printables.com/@theduckom) (Stackable PCB Standoff on Printables), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Sharing and commercial use are allowed with attribution, so the STL files are included in `mechanical/3d-printed/`, with the author credited.
 
-![The standoff pieces](images/standoff-pieces.jpg)
-
 A standoff is made of two kinds of pieces, in the picture the base pieces in the front row and the pins behind them:
 
 | Piece | File | Description | Size before scaling |

@@ -1928,7 +1928,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Banana_Jack_1Pin"
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x01_D2.4mm_OD3.6mm"
 			(at 143.51 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2018,7 +2018,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Banana_Jack_1Pin"
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x01_D2.4mm_OD3.6mm"
 			(at 143.51 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -2108,7 +2108,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector:Banana_Jack_1Pin"
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x01_D2.4mm_OD3.6mm"
 			(at 143.51 41.91 0)
 			(hide yes)
 			(show_name no)
